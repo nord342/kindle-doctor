@@ -1,0 +1,16 @@
+{
+  "SPUSBDataType": [
+    {
+      "_name": "USB 3.1 Bus",
+      "_items": [
+        {
+          "_name": "Amazon Kindle",
+          "vendor_id": "0x1949  (Amazon.com)",
+          "product_id": "0x9981",
+          "serial_num": "G000BB0000000000",
+          "manufacturer": "Amazon"
+        }
+      ]
+    }
+  ]
+}

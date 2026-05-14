@@ -1,0 +1,35 @@
+{
+  "SPUSBDataType": [
+    {
+      "_name": "USB 3.1 Bus",
+      "_items": [
+        {
+          "_name": "Amazon Kindle",
+          "vendor_id": "0x1949  (Amazon.com)",
+          "product_id": "0x0004",
+          "serial_num": "G000AA0000000000",
+          "manufacturer": "Amazon",
+          "Media": [
+            {
+              "_name": "Kindle Internal Storage",
+              "bsd_name": "disk4",
+              "volumes": [
+                {
+                  "_name": "Kindle",
+                  "bsd_name": "disk4s1",
+                  "file_system": "MS-DOS FAT32"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_name": "USB Receiver",
+          "vendor_id": "0x046d  (Logitech Inc.)",
+          "product_id": "0xc52b",
+          "manufacturer": "Logitech"
+        }
+      ]
+    }
+  ]
+}

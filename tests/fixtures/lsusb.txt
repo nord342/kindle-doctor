@@ -1,0 +1,3 @@
+Bus 002 Device 003: ID 1949:0004 Amazon.com Amazon Kindle
+Bus 002 Device 002: ID 046d:c52b Logitech, Inc. Unifying Receiver
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
